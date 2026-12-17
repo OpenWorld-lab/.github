@@ -1,0 +1,12 @@
+name: Ideia
+description: Sugerir uma função ou melhoria
+labels: [enhancement]
+body:
+  - type: textarea
+    attributes:
+      label: Qual problema isso resolve?
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Como você imagina funcionando?

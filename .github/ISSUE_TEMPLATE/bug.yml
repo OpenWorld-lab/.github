@@ -1,0 +1,22 @@
+name: Bug
+description: Algo não funciona como deveria
+labels: [bug]
+body:
+  - type: textarea
+    attributes:
+      label: O que aconteceu?
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Como reproduzir
+      placeholder: "1. Abri o app\n2. Cliquei em...\n3. Deu erro"
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: O que você esperava?
+  - type: input
+    attributes:
+      label: Versão e sistema
+      placeholder: "v1.0.0, Windows 11"
